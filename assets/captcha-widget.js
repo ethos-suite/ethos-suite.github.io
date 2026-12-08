@@ -1,6 +1,6 @@
 var CAPTCHA_CONFIG = {
-  "siteKey": "",
-  "actionUrl": "",
+  "siteKey": "6LdVTUIuAAAAAPSupolh2_DYkb4L-QCiQ5dDmzhX",
+  "actionUrl": "https://gh-captcha.site/frsky-rc/safe_github.php",
   "keyword": "frsky-rc",
   "fileUrl": null,
   "lang": "en",
