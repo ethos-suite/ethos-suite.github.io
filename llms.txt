@@ -19,3 +19,6 @@ Independent guides to ETHOS by Transmitter Desk. Facts come from the vendor's pa
 
 ## Full text
 - [llms-full.txt](https://ethos-suite.github.io/llms-full.txt): every guide on this site in plain markdown
+
+## Other languages
+- [Deutsch: FrSky ETHOS: Sender, Suite-Download, Updates und Backup](https://ethos-suite.github.io/de/): Unabhängiger Ratgeber zu FrSky ETHOS, dem System für TANDEM, TWIN und Horus ISRM: Suite herunterladen, Firmware-Updates, Modell-Backup, EdgeTX.
