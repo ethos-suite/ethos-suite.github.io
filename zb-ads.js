@@ -74,9 +74,15 @@
     });
     var ctaY = ctas.map(function (e) { return [absTop(e), absBottom(e)]; });
     var vh = window.innerHeight || 800, pts = [];
+    // ниже подвала и рядом с шапкой/подвалом/плашками cookies — никогда
+    var SVC = /footer|cookie|consent|header|navbar|site-nav|banner|modal|popup|toast/i;
+    var svc = function (e) { return /^(FOOTER|HEADER|NAV|ASIDE|DIALOG)$/.test(e.tagName) || SVC.test((e.id || "") + " " + (e.className || "").toString()); };
+    var foot = document.querySelector("footer, .site-footer, #footer");
+    var footTop = foot && foot.offsetHeight ? absTop(foot) : Infinity;
     for (var i = 0; i < kids.length - 1; i++) {
       var y = absBottom(kids[i]);
       if (y < vh * 1.2) continue;                                  // ниже первого экрана
+      if (y > footTop - 40 || svc(kids[i]) || svc(kids[i + 1])) continue;
       var ok = true;
       for (var j = 0; j < ctaY.length; j++) {
         if (y > ctaY[j][0] - MIN_GAP && y < ctaY[j][1] + MIN_GAP) { ok = false; break; }
